@@ -1,0 +1,73 @@
+[project]
+name = "sunday-service"
+version = "0.0.1"
+description = "Self-hosted sports guide (XMLTV) and channel list (M3U) for Jellyfin, built from official schedule APIs."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+authors = [{ name = "Sunday Service contributors" }]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Operating System :: OS Independent",
+    "Topic :: Multimedia :: Video",
+]
+dependencies = [
+    "fastapi>=0.115",
+    "httpx>=0.28",
+    "playwright>=1.49",
+    "pydantic>=2.9",
+    "pyyaml>=6.0",
+    "tenacity>=9.0",
+    "uvicorn[standard]>=0.32",
+]
+
+[project.scripts]
+sunday-service = "sunday_service.cli:main"
+
+[dependency-groups]
+dev = [
+    "lxml>=5.3",
+    "lxml-stubs>=0.5",
+    "mypy>=1.13",
+    "pre-commit>=4.0",
+    "pytest>=8.3",
+    "pytest-asyncio>=0.25",
+    "pytest-cov>=6.0",
+    "respx>=0.22",
+    "ruff>=0.8",
+    "syrupy>=4.8",
+    "types-pyyaml>=6.0",
+]
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "B", "UP", "SIM", "RUF", "PT", "N", "S", "C4", "DTZ"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101"]
+"practice/tests/**" = ["S101"]
+
+[tool.mypy]
+strict = true
+python_version = "3.12"
+files = ["src", "tests", "practice"]
+
+[tool.pytest.ini_options]
+addopts = "-ra --strict-markers --cov=sunday_service --cov-report=term-missing"
+testpaths = ["tests", "practice/tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.coverage.report]
+fail_under = 90
+show_missing = true

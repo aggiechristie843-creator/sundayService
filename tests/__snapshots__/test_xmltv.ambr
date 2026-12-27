@@ -1,0 +1,67 @@
+# serializer version: 1
+# name: test_sample_guide_matches_snapshot
+  '''
+  <?xml version="1.0" encoding="UTF-8"?>
+  <!DOCTYPE tv SYSTEM "xmltv.dtd">
+  <tv generator-info-name="sunday-service/0.0.1">
+    <channel id="sunday-service.nfl">
+      <display-name>Sunday Service | Game Day</display-name>
+    </channel>
+    <channel id="sunday-service.nba">
+      <display-name>Sunday Service | NBA</display-name>
+    </channel>
+    <channel id="sunday-service.nhl">
+      <display-name>Sunday Service | NHL</display-name>
+    </channel>
+    <channel id="sunday-service.mlb">
+      <display-name>Sunday Service | MLB</display-name>
+    </channel>
+    <channel id="sunday-service.new-york">
+      <display-name>Sunday Service New York</display-name>
+    </channel>
+    <programme start="20261206180000 +0000" stop="20261206213000 +0000" channel="sunday-service.nfl">
+      <title lang="en">New York Giants at Philadelphia Eagles</title>
+      <desc lang="en">NFL American Football: New York Giants at Philadelphia Eagles. Venue: Lincoln Financial Field. TV: FOX.</desc>
+      <category lang="en">Sports</category>
+      <category lang="en">NFL</category>
+    </programme>
+    <programme start="20261207003000 +0000" stop="20261207030000 +0000" channel="sunday-service.nba">
+      <title lang="en">Boston Celtics at New York Knicks</title>
+      <desc lang="en">NBA Basketball: Boston Celtics at New York Knicks. Venue: Madison Square Garden. TV: ESPN.</desc>
+      <category lang="en">Sports</category>
+      <category lang="en">NBA</category>
+    </programme>
+    <programme start="20261207000000 +0000" stop="20261207024000 +0000" channel="sunday-service.nhl">
+      <title lang="en">New York Rangers at New Jersey Devils</title>
+      <desc lang="en">NHL Ice Hockey: New York Rangers at New Jersey Devils. Venue: Prudential Center.</desc>
+      <category lang="en">Sports</category>
+      <category lang="en">NHL</category>
+    </programme>
+    <programme start="20270401171000 +0000" stop="20270401201000 +0000" channel="sunday-service.mlb">
+      <title lang="en">Atlanta Braves at New York Mets</title>
+      <desc lang="en">MLB Baseball: Atlanta Braves at New York Mets. Venue: Citi Field. TV: SNY, MLB.TV.</desc>
+      <category lang="en">Sports</category>
+      <category lang="en">MLB</category>
+    </programme>
+    <programme start="20261206180000 +0000" stop="20261206213000 +0000" channel="sunday-service.new-york">
+      <title lang="en">New York Giants at Philadelphia Eagles</title>
+      <desc lang="en">NFL American Football: New York Giants at Philadelphia Eagles. Venue: Lincoln Financial Field. TV: FOX.</desc>
+      <category lang="en">Sports</category>
+      <category lang="en">NFL</category>
+    </programme>
+    <programme start="20261207000000 +0000" stop="20261207024000 +0000" channel="sunday-service.new-york">
+      <title lang="en">New York Rangers at New Jersey Devils</title>
+      <desc lang="en">NHL Ice Hockey: New York Rangers at New Jersey Devils. Venue: Prudential Center.</desc>
+      <category lang="en">Sports</category>
+      <category lang="en">NHL</category>
+    </programme>
+    <programme start="20270401171000 +0000" stop="20270401201000 +0000" channel="sunday-service.new-york">
+      <title lang="en">Atlanta Braves at New York Mets</title>
+      <desc lang="en">MLB Baseball: Atlanta Braves at New York Mets. Venue: Citi Field. TV: SNY, MLB.TV.</desc>
+      <category lang="en">Sports</category>
+      <category lang="en">MLB</category>
+    </programme>
+  </tv>
+  
+  '''
+# ---

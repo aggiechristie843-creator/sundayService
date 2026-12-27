@@ -1,0 +1,21 @@
+<!-- Minimal DTD covering the subset of XMLTV that sunday-service emits.
+     Element order and attributes follow the XMLTV format; see https://wiki.xmltv.org/ -->
+<!ELEMENT tv (channel*, programme*)>
+<!ATTLIST tv generator-info-name CDATA #IMPLIED
+             generator-info-url CDATA #IMPLIED>
+<!ELEMENT channel (display-name+, icon*)>
+<!ATTLIST channel id CDATA #REQUIRED>
+<!ELEMENT display-name (#PCDATA)>
+<!ATTLIST display-name lang CDATA #IMPLIED>
+<!ELEMENT programme (title+, desc*, category*, icon*)>
+<!ATTLIST programme start CDATA #REQUIRED
+                    stop CDATA #IMPLIED
+                    channel CDATA #REQUIRED>
+<!ELEMENT title (#PCDATA)>
+<!ATTLIST title lang CDATA #IMPLIED>
+<!ELEMENT desc (#PCDATA)>
+<!ATTLIST desc lang CDATA #IMPLIED>
+<!ELEMENT category (#PCDATA)>
+<!ATTLIST category lang CDATA #IMPLIED>
+<!ELEMENT icon EMPTY>
+<!ATTLIST icon src CDATA #REQUIRED>

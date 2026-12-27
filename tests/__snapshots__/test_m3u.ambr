@@ -1,0 +1,17 @@
+# serializer version: 1
+# name: test_sample_playlist_matches_snapshot
+  '''
+  #EXTM3U url-tvg="http://sunday-service:8000/guide.xml"
+  #EXTINF:-1 tvg-id="sunday-service.nfl" tvg-name="Sunday Service | Game Day" group-title="Sports",Sunday Service | Game Day
+  http://127.0.0.1/sunday-service/no-stream
+  #EXTINF:-1 tvg-id="sunday-service.nba" tvg-name="Sunday Service | NBA" group-title="Sports",Sunday Service | NBA
+  http://127.0.0.1/sunday-service/no-stream
+  #EXTINF:-1 tvg-id="sunday-service.nhl" tvg-name="Sunday Service | NHL" group-title="Sports",Sunday Service | NHL
+  http://127.0.0.1/sunday-service/no-stream
+  #EXTINF:-1 tvg-id="sunday-service.mlb" tvg-name="Sunday Service | MLB" group-title="Sports",Sunday Service | MLB
+  http://127.0.0.1/sunday-service/no-stream
+  #EXTINF:-1 tvg-id="sunday-service.new-york" tvg-name="Sunday Service New York" group-title="Favorites",Sunday Service New York
+  http://127.0.0.1/sunday-service/no-stream
+  
+  '''
+# ---

@@ -1,0 +1,227 @@
+{
+  "leagues": [
+    {
+      "id": "46",
+      "uid": "s:40~l:46",
+      "name": "National Basketball Association",
+      "abbreviation": "NBA",
+      "slug": "nba"
+    }
+  ],
+  "events": [
+    {
+      "id": "401909452",
+      "uid": "s:40~l:46~e:401909452",
+      "date": "2026-12-06T00:30Z",
+      "name": "Boston Celtics at Detroit Pistons",
+      "shortName": "BOS @ DET",
+      "season": {
+        "year": 2027,
+        "type": 2,
+        "slug": "regular-season"
+      },
+      "status": {
+        "type": {
+          "id": "3",
+          "name": "STATUS_FINAL",
+          "state": "post",
+          "completed": true,
+          "description": "Final",
+          "detail": "Final",
+          "shortDetail": "Final"
+        }
+      },
+      "competitions": [
+        {
+          "id": "401909452",
+          "date": "2026-12-06T00:30Z",
+          "startDate": "2026-12-06T00:30Z",
+          "timeValid": true,
+          "neutralSite": false,
+          "venue": {
+            "id": "5404",
+            "fullName": "Little Caesars Arena",
+            "address": {
+              "city": "Detroit",
+              "state": "MI"
+            },
+            "indoor": true
+          },
+          "competitors": [
+            {
+              "id": "8",
+              "homeAway": "home",
+              "team": {
+                "id": "8",
+                "uid": "s:40~l:46~t:8",
+                "abbreviation": "DET",
+                "displayName": "Detroit Pistons",
+                "shortDisplayName": "Pistons",
+                "name": "Pistons",
+                "location": "Detroit",
+                "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+              }
+            },
+            {
+              "id": "2",
+              "homeAway": "away",
+              "team": {
+                "id": "2",
+                "uid": "s:40~l:46~t:2",
+                "abbreviation": "BOS",
+                "displayName": "Boston Celtics",
+                "shortDisplayName": "Celtics",
+                "name": "Celtics",
+                "location": "Boston",
+                "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+              }
+            }
+          ],
+          "status": {
+            "type": {
+              "id": "3",
+              "name": "STATUS_FINAL",
+              "state": "post",
+              "completed": true,
+              "description": "Final",
+              "detail": "Final",
+              "shortDetail": "Final"
+            }
+          },
+          "broadcasts": [
+            {
+              "market": "national",
+              "names": [
+                "Prime Video"
+              ]
+            }
+          ],
+          "geoBroadcasts": [
+            {
+              "type": {
+                "id": "4",
+                "shortName": "Streaming"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "Prime Video"
+              },
+              "lang": "en",
+              "region": "us"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401909453",
+      "uid": "s:40~l:46~e:401909453",
+      "date": "2026-12-06T03:00Z",
+      "name": "Memphis Grizzlies at Portland Trail Blazers",
+      "shortName": "MEM @ POR",
+      "season": {
+        "year": 2027,
+        "type": 2,
+        "slug": "regular-season"
+      },
+      "status": {
+        "type": {
+          "id": "3",
+          "name": "STATUS_FINAL",
+          "state": "post",
+          "completed": true,
+          "description": "Final",
+          "detail": "Final",
+          "shortDetail": "Final"
+        }
+      },
+      "competitions": [
+        {
+          "id": "401909453",
+          "date": "2026-12-06T03:00Z",
+          "startDate": "2026-12-06T03:00Z",
+          "timeValid": true,
+          "neutralSite": false,
+          "venue": {
+            "id": "3423",
+            "fullName": "Moda Center",
+            "address": {
+              "city": "Portland",
+              "state": "OR"
+            },
+            "indoor": true
+          },
+          "competitors": [
+            {
+              "id": "22",
+              "homeAway": "home",
+              "team": {
+                "id": "22",
+                "uid": "s:40~l:46~t:22",
+                "abbreviation": "POR",
+                "displayName": "Portland Trail Blazers",
+                "shortDisplayName": "Trail Blazers",
+                "name": "Trail Blazers",
+                "location": "Portland",
+                "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+              }
+            },
+            {
+              "id": "29",
+              "homeAway": "away",
+              "team": {
+                "id": "29",
+                "uid": "s:40~l:46~t:29",
+                "abbreviation": "MEM",
+                "displayName": "Memphis Grizzlies",
+                "shortDisplayName": "Grizzlies",
+                "name": "Grizzlies",
+                "location": "Memphis",
+                "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+              }
+            }
+          ],
+          "status": {
+            "type": {
+              "id": "3",
+              "name": "STATUS_FINAL",
+              "state": "post",
+              "completed": true,
+              "description": "Final",
+              "detail": "Final",
+              "shortDetail": "Final"
+            }
+          },
+          "broadcasts": [
+            {
+              "market": "national",
+              "names": [
+                "Prime Video"
+              ]
+            }
+          ],
+          "geoBroadcasts": [
+            {
+              "type": {
+                "id": "4",
+                "shortName": "Streaming"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "Prime Video"
+              },
+              "lang": "en",
+              "region": "us"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

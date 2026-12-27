@@ -1,0 +1,52 @@
+# Copy to config.yaml and adjust. Every key is optional; these are the defaults
+# unless noted. Run with: sunday-service serve --config config.yaml
+
+leagues: [nfl, nba, nhl, mlb]
+days: 7               # how far ahead to fetch
+keep_past_hours: 12   # keep finished games in the guide this long
+lanes: 8              # numbered channels per league (Sunday Service | NBA 1..8)
+refresh_minutes: 60   # how often to re-fetch schedules
+database: data/sunday-service.db
+capture_registry: data/captured.json  # reviewed game pages registered by sunday-service capture
+# Uncomment to enable periodic game-page discovery (disabled by default).
+# source_listing_url: https://sports.example/live-stream/nfl/v1
+source_refresh_minutes: 15            # discover game pages, including pregame pages
+# Opt in to preparing recipes for new NFL games using an approved provider pattern.
+# auto_source_profile:
+#   resolution_mode: embedded_hls  # Or browser for a click-driven player.
+#   page_host: sports.example
+#   player_frame_host: player.example
+#   playlist_host: media.example
+#   preferred_playlist_host: new-media.example  # Optional, tried before playlist_host.
+#   playlist_suffix: /load-playlist  # Published master path for embedded_hls.
+#   delivery: normalized_hls
+playback_timeout_seconds: 45          # total deadline for resolving a fresh stream on tune
+
+# How Jellyfin reaches this server. Adds url-tvg to the playlist. (default: unset)
+# public_url: http://sunday-service.local:8000
+
+# Streams you are entitled to watch, by channel. Channels without one point at
+# placeholder_stream_url and are guide-only. (default: none)
+# streams:
+#   nba-1: http://hdhomerun.local:5004/auto/v7.1
+#   nfl-1: http://eplustv.local:8000/channels/1.m3u8
+
+# Channels that follow your teams. Team ids are "<league>.<abbreviation>",
+# lower case, using ESPN's abbreviations (the Knicks are "nba.ny"). (default: none)
+# favorites:
+#   - id: new-york
+#     name: New York Teams
+#     teams: [nfl.nyg, nba.ny, nhl.nyr, mlb.nym]
+
+# Ordered backup recipe IDs for a specific schedule event (see /api/events).
+# Confirm every recipe carries the same matchup and kickoff before adding it.
+# event_backup_sources:
+#   nfl.123456: [backup.game-a, backup.game-b]
+
+# Optional default player to try before the automatic source's selected player.
+# default_player_profile:
+#   page_host: games.example
+#   player_frame_host: player.example
+#   playlist_host: media.example
+#   playlist_subdomains: false
+#   delivery: redirect
