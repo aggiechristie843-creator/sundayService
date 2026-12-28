@@ -1,9 +1,4 @@
-"""ESPN's public scoreboard JSON.
-
-This API is undocumented: it has no published terms or stability promise. Sunday Service uses it
-for personal, low-volume schedule lookups only (one request per league per day, cached),
-keeps the parsing in one place, and fails soft so a change upstream doesn't take the guide down.
-"""
+"""Read league schedules from ESPN scoreboard JSON with caching and retries."""
 
 from __future__ import annotations
 
